@@ -69,10 +69,18 @@ def index_shuffle(txt):
 def min_removals(nums):
     return sum(nums) % 2
 
+def last_digit(n):
+    to_str= str(n)
+    return int(to_str[-1])
+
+
+
+
+nu = 12345
+print(last_digit(nu))
+
 numbers= [9,11,7]
 print(min_removals(numbers))
-
-
 
 inputs = ['a', 'b', 'c', 'd','abcd']
 
