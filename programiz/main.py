@@ -73,8 +73,14 @@ def last_digit(n):
     to_str= str(n)
     return int(to_str[-1])
 
-
-
+def is_subset(list1, list2):
+    if not list1:
+        return True 
+    for items in list1:
+        for num in list2:
+            if items == num:
+                return True
+    return False
 
 nu = 12345
 print(last_digit(nu))
