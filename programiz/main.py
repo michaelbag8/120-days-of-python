@@ -85,6 +85,12 @@ def is_subset(list1, list2):
 def largest_swap(num):
     strs = str(num)
     return strs > strs[::-1]
+    
+def double_letters(s):
+    w= ""
+    for e in s:
+        w += e*2
+    return w
 
 nu = 12345
 print(last_digit(nu))
