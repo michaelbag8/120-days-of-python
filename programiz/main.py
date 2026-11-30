@@ -92,6 +92,11 @@ def double_letters(s):
         w += e*2
     return w
 
+def bill_split(amount, friends):
+    percent= (20/100) * amount
+    total = (amount + percent ) / friends
+    return round(total, 2)
+
 nu = 12345
 print(last_digit(nu))
 
