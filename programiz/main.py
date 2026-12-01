@@ -97,6 +97,20 @@ def bill_split(amount, friends):
     total = (amount + percent ) / friends
     return round(total, 2)
 
+def max_value(s):
+    digits = [int(char) for char in s.split()]
+            
+    if not digits:
+        return 0
+
+    total = digits[0]
+    for d in digits[1:]:
+        total = max(total + d , total * d)
+                                                
+    return total
+
+
+
 nu = 12345
 print(last_digit(nu))
 
