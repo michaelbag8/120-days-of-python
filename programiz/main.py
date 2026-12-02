@@ -108,7 +108,10 @@ def max_value(s):
         total = max(total + d , total * d)
                                                 
     return total
-
+    
+def has_spaces(s):
+    return any(char.isspace() for char in s)
+    
 
 
 nu = 12345
