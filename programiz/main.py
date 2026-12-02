@@ -113,7 +113,12 @@ def has_spaces(s):
     return any(char.isspace() for char in s)
     
 
-
+def first_nonrepeated(s):
+    for letter in s:
+        if s.count(letter) == 1:
+            return letter
+    return ""
+    
 nu = 12345
 print(last_digit(nu))
 
