@@ -9,4 +9,6 @@ def remove_nth_character(string, n):
       if index != n:
           wrd += letter
   return wrd
-    
+
+def filter_integers(lst):
+    return [digits for digits in lst if type(digits)==int]
