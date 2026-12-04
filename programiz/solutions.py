@@ -12,3 +12,6 @@ def remove_nth_character(string, n):
 
 def filter_integers(lst):
     return [digits for digits in lst if type(digits)==int]
+    
+def numbers_to_dict(numbers):
+    return {str(num): num*num for num in numbers }
