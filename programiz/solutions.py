@@ -23,3 +23,15 @@ def filter_by_star_rating(hotels, min_stars):
             filtered_list.append(hotel)
     
     return filtered_list
+    
+def find_mismatch(nums):
+    repeated = 0
+    missing = 0   
+    for i in range(len(nums)+1):
+        if nums.count(i) == 2:
+            repeated=i
+        elif nums.count(i) == 0:
+            missing=i
+    return [repeated,missing]
+
+
