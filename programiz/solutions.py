@@ -15,3 +15,11 @@ def filter_integers(lst):
     
 def numbers_to_dict(numbers):
     return {str(num): num*num for num in numbers }
+    
+def filter_by_star_rating(hotels, min_stars):
+    filtered_list = []
+    for hotel in hotels:
+        if hotel['stars'] >= min_stars:
+            filtered_list.append(hotel)
+    
+    return filtered_list
