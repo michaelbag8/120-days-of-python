@@ -34,4 +34,11 @@ def find_mismatch(nums):
             missing=i
     return [repeated,missing]
 
+def find_largest(numbers):
+    largest = numbers[0]
+    for number in numbers:
+        if number > largest:
+            largest = number
+    return largest
+
 
