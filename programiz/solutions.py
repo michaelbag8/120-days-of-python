@@ -1,5 +1,13 @@
 # Solutions to Programiz community-challenges
 
+from collections import Counter
+
+def most_common_character(s):
+    if not s:
+        return None
+    return Counter(s).most_common(1)[0][0]
+
+
 def remove_ith_character(string, i):
     if 0 <= i < len(string):
         return string[:i] + string[i+1:]
