@@ -1,3 +1,5 @@
+# Solutions to Programiz community-challenges
+
 def remove_ith_character(string, i):
     if 0 <= i < len(string):
         return string[:i] + string[i+1:]
