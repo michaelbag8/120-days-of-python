@@ -7,6 +7,10 @@ def most_common_character(s):
         return None
     return Counter(s).most_common(1)[0][0]
 
+def find_remainder(num1, num2):
+    remainder = num1 % num2
+    return remainder
+
 
 def remove_ith_character(string, i):
     if 0 <= i < len(string):
