@@ -1,6 +1,10 @@
 # Solutions to Programiz community-challenges
 
 from collections import Counter
+import math
+
+def solve_exponential(base, result):
+    return round(math.log(result,base))
 
 def most_common_character(s):
     if not s:
