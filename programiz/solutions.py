@@ -6,6 +6,16 @@ import math
 def solve_exponential(base, result):
     return round(math.log(result,base))
 
+def move_zeroes_to_end(n):
+    non_zero_str = ''
+    zero_str = ''
+    for digit in str(n):
+        if digit == '0':
+            zero_str += digit
+        else:
+            non_zero_str += digit
+    return int(non_zero_str + zero_str)
+    
 def most_common_character(s):
     if not s:
         return None
