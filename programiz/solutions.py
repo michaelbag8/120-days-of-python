@@ -3,6 +3,16 @@
 from collections import Counter
 import math
 
+def compare_versions(version1, version2):
+    from itertools import zip_longest
+    for v1, v2 in zip_longest(version1.split('.'), version2.split('.'), fillvalue='0'):
+        i1, i2 = int(v1), int(v2)
+        if i1 < i2:
+            return -1
+        if i1 > i2:
+            return 1
+    return 0
+
 def solve_exponential(base, result):
     return round(math.log(result,base))
 
