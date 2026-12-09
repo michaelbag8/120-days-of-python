@@ -4,6 +4,17 @@ from collections import Counter
 from itertools import zip_longest
 import math
 
+def is_erdswoods(n):
+    F = 0
+    for i in range(n+1):
+        for j in range(n+1):
+            if i**2 + j ** 2 == n:
+                F =1
+    if F == 1:
+        return False
+    else:
+        return True
+
 def compare_versions(version1, version2):
     for v1, v2 in zip_longest(version1.split('.'), version2.split('.'), fillvalue='0'):
         i1, i2 = int(v1), int(v2)
