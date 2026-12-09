@@ -1,10 +1,10 @@
 # Solutions to Programiz community-challenges
 
 from collections import Counter
+from itertools import zip_longest
 import math
 
 def compare_versions(version1, version2):
-    from itertools import zip_longest
     for v1, v2 in zip_longest(version1.split('.'), version2.split('.'), fillvalue='0'):
         i1, i2 = int(v1), int(v2)
         if i1 < i2:
