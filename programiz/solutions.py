@@ -4,6 +4,15 @@ from collections import Counter
 from itertools import zip_longest
 import math
 
+def find_pairs(lst1,lst2,x):
+    z=[]
+    for i in lst1:
+        for j in lst2:
+            if i+j == x:
+                z.append((i,j))
+    return z
+    
+
 def is_erdswoods(n):
     F = 0
     for i in range(n+1):
