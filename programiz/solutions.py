@@ -4,6 +4,24 @@ from collections import Counter
 from itertools import zip_longest
 import math
 
+def sequence_counter(x):
+    counter_tab = [1]
+    for i in range (1,len(x)):
+        y = 2
+        counter = 1
+        while (x[-i::]==x[-i*y:-i*y+i]):
+            counter +=1
+            y += 1
+            if y*i>len(x):
+                break
+        counter_tab.append(counter)
+    return max(counter_tab)
+def gijswijts_sequence(n):
+    tab = [1]
+    while len(tab)<n:
+        tab.append(sequence_counter(tab))
+    return tab
+    
 def find_pairs(lst1,lst2,x):
     z=[]
     for i in lst1:
