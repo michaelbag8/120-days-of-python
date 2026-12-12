@@ -4,6 +4,16 @@ from collections import Counter
 from itertools import zip_longest
 import math
 
+import itertools
+def next_largest_number(n):
+    combs = list(itertools.permutations(str(n), len(str(n))))
+    combs = map(lambda comb: int(''.join(comb)), combs)
+    combs = list(filter(lambda x: x > n, combs))
+    combs.sort()
+    if len(combs) == 0:
+        return -1
+    return combs[0]
+
 def sequence_counter(x):
     counter_tab = [1]
     for i in range (1,len(x)):
