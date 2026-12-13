@@ -5,6 +5,10 @@ from itertools import zip_longest
 import math
 import itertools
 
+def add_binary(a, b):
+    result = bin(int(a, 2) + int(b, 2))[2:]
+    return result
+
 def is_last_character_one_bit(bits):
     i = 0
     n = len(bits)
