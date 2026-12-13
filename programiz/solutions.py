@@ -5,6 +5,17 @@ from itertools import zip_longest
 import math
 import itertools
 
+def is_last_character_one_bit(bits):
+    i = 0
+    n = len(bits)
+    while i < n - 1:
+        if bits[i] == 1:
+            i += 2
+        else:
+            i += 1
+    return i == n - 1
+    
+
 def integer_to_roman(num):
     values = [
         (1000, "M"),
