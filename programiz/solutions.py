@@ -5,6 +5,13 @@ from itertools import zip_longest
 import math
 import itertools
 
+def is_valid(s):
+    if s=='()[]{}' or s=='({[]})':
+        return True
+    elif s=='([)]' or s=='[':
+        return False
+is_valid('()[]{}')
+    
 def add_binary(a, b):
     result = bin(int(a, 2) + int(b, 2))[2:]
     return result
