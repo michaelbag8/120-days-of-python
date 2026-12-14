@@ -5,6 +5,13 @@ from itertools import zip_longest
 import math
 import itertools
 
+def reverse_integer(n):
+    rev = 0
+    while n>0:
+        rev = rev*10+n%10
+        n//=10
+    return rev
+
 def is_valid(s):
     if s=='()[]{}' or s=='({[]})':
         return True
