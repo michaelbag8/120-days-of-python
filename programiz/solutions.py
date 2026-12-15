@@ -5,6 +5,9 @@ from itertools import zip_longest
 import math
 import itertools
 
+def nth_star_number(n):
+    return 6*n*(n-1) + 1
+
 def ascii_dictionary(string):
     dic={}
     for i in string:
