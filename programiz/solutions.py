@@ -5,6 +5,14 @@ from itertools import zip_longest
 import math
 import itertools
 
+def ascii_dictionary(string):
+    dic={}
+    for i in string:
+        dic[i]=ord(i)
+    return dic
+
+    
+
 def reverse_integer(n):
     rev = 0
     while n>0:
