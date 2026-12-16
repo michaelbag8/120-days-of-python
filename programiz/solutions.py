@@ -5,6 +5,22 @@ from itertools import zip_longest
 import math
 import itertools
 
+def recaman_sequence(n):
+    def helper(seq, i):
+        if i == 0:
+            seq.append(0)
+            return helper(seq, i + 1)
+        if i >= n:
+            return seq
+        candidate = seq[i - 1] - i
+        if candidate > 0 and candidate not in seq:
+            seq.append(candidate)
+        else:
+            seq.append(seq[i - 1] + i)
+        return helper(seq, i + 1)
+        
+    return helper([], 0)
+    
 def decode_ways(n):
     s = str(n)
     if not s or s[0] == '0':
