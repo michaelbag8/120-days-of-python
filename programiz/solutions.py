@@ -5,6 +5,12 @@ from itertools import zip_longest
 import math
 import itertools
 
+import re
+
+def validate_postal_code(code):
+    return bool(re.fullmatch(r'\d{3}-\d{3}', code))
+    
+
 def recaman_sequence(n):
     def helper(seq, i):
         if i == 0:
