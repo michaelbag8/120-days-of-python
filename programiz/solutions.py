@@ -6,6 +6,9 @@ import math
 import itertools
 import re
 
+def chunk_list(lst, n):
+    return [lst[i:n+i] for i in range(0, len(lst), n)]
+
 def find_zero_sum_triplets(lst):
     s=set()
     sum=0
@@ -16,7 +19,6 @@ def find_zero_sum_triplets(lst):
                         s.add(tuple(sorted((lst[i],lst[j],lst[k]))))
     o=sorted(s)
     return o
-
 
 def reverse_binary(n):
     n=bin(n)
