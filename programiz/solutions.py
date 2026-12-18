@@ -6,6 +6,18 @@ import math
 import itertools
 import re
 
+def find_zero_sum_triplets(lst):
+    s=set()
+    sum=0
+    for i in range(len(lst)):
+        for j in range(i+1,len(lst)):
+            for k in range(j+1,len(lst)):
+                    if lst[i]+lst[j]+lst[k]==0:
+                        s.add(tuple(sorted((lst[i],lst[j],lst[k]))))
+    o=sorted(s)
+    return o
+
+
 def reverse_binary(n):
     n=bin(n)
     n=list(n[2:])
