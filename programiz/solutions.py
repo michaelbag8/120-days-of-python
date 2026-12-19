@@ -6,7 +6,22 @@ import math
 import itertools
 import re
 
+def multiply_two(a, b):
+    rows_a, cols_a = len(a), len(a[0])
+    cols_b = len(b[0])
+    result = [[0] * cols_b for _ in range(rows_a)]
+    for i in range(rows_a):
+        for j in range(cols_b):
+            for k in range(cols_a):
+                result[i][j] += a[i][k] * b[k][j]
+    return result
 
+def matrix_multiplication(matrices):
+    product = matrices[0]
+    for matrix in matrices[1:]:
+        product = multiply_two(product, matrix)
+    return product
+    
 def can_see_stage(seats):
     if not seats:
         return True
