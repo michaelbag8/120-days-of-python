@@ -6,6 +6,21 @@ import math
 import itertools
 import re
 
+
+def can_see_stage(seats):
+    if not seats:
+        return True
+
+    rows = len(seats)
+    cols = len(seats[0])
+
+    for j in range(cols):
+        for i in range(1, rows):
+            if seats[i][j] <= seats[i - 1][j]:
+                return False
+
+    return True
+
 def chunk_list(lst, n):
     return [lst[i:n+i] for i in range(0, len(lst), n)]
 
