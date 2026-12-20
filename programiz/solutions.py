@@ -6,6 +6,11 @@ import math
 import itertools
 import re
 
+def compute_equation(a: int | float, b: int | float) -> int | float:
+    return ((a ** 2) + (b ** 2))
+
+print(compute_equation(3, 4))
+
 def mask_credit_card(card_number):
     card_number = str(card_number)
 
