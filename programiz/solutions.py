@@ -6,6 +6,13 @@ import math
 import itertools
 import re
 
+def mask_credit_card(card_number):
+    card_number = str(card_number)
+
+    new_card_number = "*" * (len(card_number) - 4) + card_number[-4:]
+     
+    return new_card_number
+
 def multiply_two(a, b):
     rows_a, cols_a = len(a), len(a[0])
     cols_b = len(b[0])
