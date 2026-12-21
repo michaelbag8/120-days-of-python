@@ -6,6 +6,11 @@ import math
 import itertools
 import re
 
+def invert_color(color):
+    hash_be_gone = color.lstrip('#')
+    flip_out = tuple(255 - int(hash_be_gone[i:i+2], 16) for i in (0, 2, 4))
+    return '#{:02x}{:02x}{:02x}'.format(flip_out[0], flip_out[1], flip_out[2])
+
 def compute_equation(a: int | float, b: int | float) -> int | float:
     return ((a ** 2) + (b ** 2))
 
