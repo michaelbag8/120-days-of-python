@@ -6,6 +6,14 @@ import math
 import itertools
 import re
 
+def calculate_euler(precision):
+    e=2
+    f=1
+    for i in range(2,precision):
+        f=f*i
+        e+=(1/f)
+    return round(e,precision)
+
 def invert_color(color):
     hash_be_gone = color.lstrip('#')
     flip_out = tuple(255 - int(hash_be_gone[i:i+2], 16) for i in (0, 2, 4))
