@@ -6,6 +6,11 @@ import math
 import itertools
 import re
 
+def robot_path(commands):
+    x = commands.count('R') - commands.count('L')
+    y = commands.count('U') - commands.count('D')
+    return (x, y)
+
 def first_unique_char(s):
     for i in range(len(s)):
         if s.count(s[i]) <= 1:
