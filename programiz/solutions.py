@@ -6,6 +6,13 @@ import math
 import itertools
 import re
 
+def first_unique_char(s):
+    for i in range(len(s)):
+        if s.count(s[i]) <= 1:
+            return i
+    else:
+        return -1
+
 def calculate_euler(precision):
     e=2
     f=1
