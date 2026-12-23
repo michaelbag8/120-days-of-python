@@ -1,10 +1,17 @@
 # Solutions to Programiz community-challenges
-
 from collections import Counter
 from itertools import zip_longest
 import math
 import itertools
 import re
+
+def check_sublist_sum(nums, k):
+    import itertools
+    for i in itertools.combinations(nums, 2):
+        if sum(i) == k:
+            return True
+    return False
+
 
 def robot_path(commands):
     x = commands.count('R') - commands.count('L')
