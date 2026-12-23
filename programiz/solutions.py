@@ -5,6 +5,9 @@ import math
 import itertools
 import re
 
+def is_anagram_substring(s1, s2):
+    return ''.join(sorted(s1)) in ''.join(sorted(s2))
+
 def check_sublist_sum(nums, k):
     import itertools
     for i in itertools.combinations(nums, 2):
