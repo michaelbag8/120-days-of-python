@@ -5,6 +5,9 @@ import math
 import itertools
 import re
 
+def get_factors(n):
+    return [i for i in range(1,n+1) if n%i==0]
+
 def is_anagram_substring(s1, s2):
     return ''.join(sorted(s1)) in ''.join(sorted(s2))
 
