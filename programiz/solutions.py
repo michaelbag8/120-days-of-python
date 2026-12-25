@@ -5,6 +5,14 @@ import math
 import itertools
 import re
 
+def fibonacci_string(n):
+    if n == 1:
+        return 'a'
+    elif n == 2:
+        return 'b'
+    else:
+        return fibonacci_string(n-2) + fibonacci_string(n-1)
+
 def wildcard_matching(s: str, p: str) -> bool:
     i = j = 0
     star_idx = -1
