@@ -5,6 +5,11 @@ import math
 import itertools
 import re
 
+def longest_zero_sequence(binary_string):
+    #binary_string.strip()
+    string = binary_string.split("1")
+    return len(max(string))
+
 def perform_operations(a, b):
     quotient = a // b
     remainder = a % b
