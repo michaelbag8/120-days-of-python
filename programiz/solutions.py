@@ -5,6 +5,13 @@ import math
 import itertools
 import re
 
+def perform_operations(a, b):
+    quotient = a // b
+    remainder = a % b
+    result = divmod(a, b)
+
+    return (quotient, remainder, result)
+
 def fibonacci_string(n):
     if n == 1:
         return 'a'
