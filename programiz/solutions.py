@@ -5,6 +5,21 @@ import math
 import itertools
 import re
 
+def is_interleave(s1, s2, s3):
+    s1 = list(s1)
+    s2 = list(s2)
+    for letter in s3 :
+        if s2 and letter == s2[0] :
+            s2.pop(0)
+        elif s1 and letter == s1[0] :
+            s1.pop(0)
+        else :
+            return False
+    if s1 == [] and s2 == [] :
+        return True
+    else :
+        return False
+
 def find_median(lst):
     l1 = sorted(lst)
     out = 0
