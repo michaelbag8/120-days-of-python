@@ -5,6 +5,17 @@ import math
 import itertools
 import re
 
+def find_median(lst):
+    l1 = sorted(lst)
+    out = 0
+    if len(lst)%2==0:
+        mid = round(len(lst)/2)
+        out = (l1[mid]+l1[mid-1])/2      
+    else:
+        mid = round(len(l1)/2)-1
+        out = l1[mid]
+    return out
+
 def longest_zero_sequence(binary_string):
     #binary_string.strip()
     string = binary_string.split("1")
