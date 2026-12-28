@@ -5,6 +5,10 @@ import math
 import itertools
 import re
 
+def find_mth_smallest(lst,m):
+    lst = sorted(sum(lst, []))
+    return lst[m-1]
+
 def is_interleave(s1, s2, s3):
     s1 = list(s1)
     s2 = list(s2)
