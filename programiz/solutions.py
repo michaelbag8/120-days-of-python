@@ -5,6 +5,34 @@ import math
 import itertools
 import re
 
+def complex_operations(a, b):
+    compl = []
+    op = {}
+    a = a[:-1]
+    b = b[:-1]
+    x = a.split('+')
+    y = b.split('+')
+    x0 = int(x[0])
+    y0 = int(y[0])
+    x1 = int(x[1])
+    y1 = int(y[1])
+    if x1 + y1 > 0:
+        add = eval(str(x0 + y0) + '+' + str(x1 + y1) + 'j')
+        sub = eval(str(x0 - y0) + '+' + str(x1 - y1) + 'j')
+        mult = eval(str(x0 * y0 - x1 * y1) + '+' + str(x0 * y1 + x1 * y0) + 'j')
+        div = eval(str(round((x0 * y0 + x1 * y1) / (y0 ** 2 + y1 ** 2), 2)) + '+' + str(round((y0 * x1 - x0 * y1) / (y0 ** 2 + y1 ** 2), 2)) + 'j')
+    else:
+        add = eval(str(x0 + y0) + str(x1 + y1) + 'j')
+        sub = eval(str(x0 - y0) + str(x1 - y1) + 'j')
+        mult = eval(str(x0 * y0 - x1 * y1) + str(x0 * y1 + x1 * y0) + 'j')
+        div = eval(str(round((x0 * y0 + x1 * y1) / (y0 ** 2 + y1 ** 2), 2)) + str(round((y0 * x1 - x0 * y1) / (y0 ** 2 + y1 ** 2), 2)) + 'j')
+        op = {}
+    op['Addition'] = add
+    op['Subtraction'] = sub
+    op['Multiplication'] = mult
+    op['Division'] = div
+    return op
+    
 def find_mth_smallest(lst,m):
     lst = sorted(sum(lst, []))
     return lst[m-1]
