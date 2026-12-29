@@ -5,6 +5,12 @@ import math
 import itertools
 import re
 
+def caesar_cipher(text, shift):
+    text = list(text)
+    for i in range(len(text)):
+        text[i] = chr((ord(text[i]) - (ord('A')) + shift) % 26 + ord('A'))
+    return ''.join(text)
+
 def complex_operations(a, b):
     compl = []
     op = {}
