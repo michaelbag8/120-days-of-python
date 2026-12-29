@@ -5,6 +5,9 @@ import math
 import itertools
 import re
 
+def two_sum(nums, target):
+    return [i for i in range(len(nums)) if (target - nums[i]) in nums[:i]+nums[i+1:]]
+
 def caesar_cipher(text, shift):
     text = list(text)
     for i in range(len(text)):
