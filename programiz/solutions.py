@@ -5,6 +5,21 @@ import math
 import itertools
 import re
 
+def perrin(n):
+    if n == 0:
+        return 3
+    if n == 1:
+        return 0
+    if n == 2:
+        return 2
+
+    a, b, c = 3, 0, 2
+
+    for i in range(3, n + 1):
+        a, b, c = b, c, a + b
+
+    return c
+
 def farey_sequence(n):
 
     s = []
