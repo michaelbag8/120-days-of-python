@@ -5,6 +5,18 @@ import math
 import itertools
 import re
 
+def farey_sequence(n):
+
+    s = []
+
+    for d in range(1, n+1):
+        for a in range(d+1):
+            if a/d in [i[0] for i in s]:
+                continue
+            s.append((a/d, d))
+    
+    return [i[1] for i in sorted(s, key=lambda var: var[0])]
+
 def two_sum(nums, target):
     return [i for i in range(len(nums)) if (target - nums[i]) in nums[:i]+nums[i+1:]]
 
