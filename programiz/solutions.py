@@ -5,6 +5,10 @@ import math
 import itertools
 import re
 
+def product_except_self(nums):
+    product = (math.prod(nums))
+    return [product//x for x in nums]
+
 def perrin(n):
     if n == 0:
         return 3
