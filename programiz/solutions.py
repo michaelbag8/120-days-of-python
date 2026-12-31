@@ -5,6 +5,19 @@ import math
 import itertools
 import re
 
+def wildcard_matching(s, p):
+    new_p = ""
+    for i in p:
+        if i == "*":
+            new_p += ".*"
+        elif i == "?":
+            new_p += ".{1}"
+        else:
+            new_p += i
+    if re.fullmatch(new_p,s):
+        return True
+    return False
+
 def product_except_self(nums):
     product = (math.prod(nums))
     return [product//x for x in nums]
