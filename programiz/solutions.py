@@ -5,6 +5,21 @@ import math
 import itertools
 import re
 
+def rearrange_string(s):
+    letters = []
+    sumOfNumbers = 0
+    
+    
+    for letter in s:
+        if letter.isalpha():
+            letters.append(letter)
+
+        else:
+            sumOfNumbers += int(letter)
+
+    return ''.join(sorted(letters)) + str(sumOfNumbers)
+
+
 def wildcard_matching(s, p):
     new_p = ""
     for i in p:
